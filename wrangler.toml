@@ -1,0 +1,8 @@
+# Web estática servida por Cloudflare Workers. Publicar: npx wrangler deploy
+name = "godafly"
+account_id = "57bbb5b0bf85f46e65a33711d33ba62c"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[assets]
+directory = "."

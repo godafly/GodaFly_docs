@@ -1,0 +1,15 @@
+# Archivos del repo que no se publican en la web
+.git
+.github
+.gitignore
+.gitkeep
+.assetsignore
+.nojekyll
+.wrangler
+.taste-skill
+.DS_Store
+node_modules
+wrangler.toml
+README.md
+CNAME
+*.sql
