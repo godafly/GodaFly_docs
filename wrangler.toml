@@ -6,3 +6,11 @@ workers_dev = true
 
 [assets]
 directory = "."
+
+[[routes]]
+pattern = "godafly.com"
+custom_domain = true
+
+[[routes]]
+pattern = "www.godafly.com"
+custom_domain = true
